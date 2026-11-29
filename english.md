@@ -136,7 +136,7 @@ bustling
 - The market was bustling. — Рынок был оживлённым.
 - We walked through a bustling street. — Мы шли по шумной оживлённой улице.
 - The office is bustling on Mondays. — По понедельникам в офисе кипит работа.
-<!--SR:!2026-11-27,52,250-->
+<!--SR:!2027-05-28,182,270-->
 
 nursing their drinks
 ?
@@ -448,7 +448,7 @@ Blood-splattered
 - The wall was blood-splattered. — Стена была забрызгана кровью.
 - Police found a blood-splattered shirt. — Полиция нашла рубашку в крови.
 - The scene was blood-splattered and chaotic. — Сцена была кровавой и хаотичной.
-<!--SR:!2026-11-26,67,310-->
+<!--SR:!2027-09-10,287,330-->
 
 assessment
 ?
@@ -488,7 +488,7 @@ quirky
 - The app has a quirky design. — У приложения необычный дизайн.
 - He has a quirky sense of humor. — У него странноватое чувство юмора.
 - It's a quirky little cafe. — Это маленькое кафе с характером.
-<!--SR:!2026-11-24,56,310-->
+<!--SR:!2027-07-23,240,330-->
 
 The 150m record is a quirky entry in the athletics almanac — Usain Bolt ran a 14.35 on a straight track in Manchester back in 2009, but that course didn't meet standard criteria — making Lyles' effort on a conventional bend-and-straight layout the legitimate benchmark
 ?
@@ -592,7 +592,7 @@ Settle
 - They settled in a small town. — Они поселились в маленьком городе.
 - Let's settle this question now. — Давай уладим этот вопрос сейчас.
 - The dust settled on the table. — Пыль осела на столе.
-<!--SR:!2026-11-24,67,270-->
+<!--SR:!2027-08-05,253,290-->
 
 Perpetually stoked
 ?
@@ -816,7 +816,7 @@ national forest preserve
 - The trail crosses a national forest preserve. — Тропа проходит через национальную лесную заповедную территорию.
 - Camping is allowed in the forest preserve. — В лесном заповеднике разрешён кемпинг.
 - Rangers protect the national forest preserve. — Рейнджеры охраняют национальный лесной заповедник.
-<!--SR:!2026-11-27,60,310-->
+<!--SR:!2027-08-11,257,330-->
 
 gorge
 ?
@@ -1264,7 +1264,7 @@ stoop
 - He tends to stoop when he walks. — Он склонен сутулиться при ходьбе.
 - She stooped to pick up the key. — Она наклонилась, чтобы поднять ключ.
 - We sat on the front stoop. — Мы сидели на крыльце перед входом.
-<!--SR:!2026-11-24,41,290-->
+<!--SR:!2027-05-12,166,310-->
 
 Nomadic
 ?
@@ -1272,7 +1272,7 @@ Nomadic
 - Nomadic people move with the seasons. — Кочевые народы перемещаются вслед за сезонами.
 - He enjoys a nomadic lifestyle. — Ему нравится кочевой образ жизни.
 - The group lived a nomadic life. — Группа вела кочевой образ жизни.
-<!--SR:!2026-11-25,66,310-->
+<!--SR:!2027-09-04,283,330-->
 
 Sedentary
 ?
@@ -1344,7 +1344,7 @@ ridiculous
 - That price is ridiculous. — Эта цена нелепа.
 - He looked ridiculous in that hat. — В той шляпе он выглядел смешно.
 - The idea sounds ridiculous. — Идея звучит абсурдно.
-<!--SR:!2026-11-26,47,290-->
+<!--SR:!2027-06-02,187,310-->
 
 sophisticated
 ?
@@ -1384,7 +1384,7 @@ I get the final result with the new context incorporated
 - I reviewed the answer with your feedback incorporated. — Я проверил ответ с учётом твоих замечаний.
 - The report was updated with the new data incorporated. — Отчёт обновили с учётом новых данных.
 - Here is the plan with all changes incorporated. — Вот план, в котором учтены все изменения.
-<!--SR:!2026-11-27,41,290-->
+<!--SR:!2027-05-11,165,310-->
 
 scattered
 ?
@@ -1432,7 +1432,7 @@ bundled
 - The cables were bundled together. — Кабели были связаны вместе.
 - The software comes bundled with the device. — Программа поставляется вместе с устройством.
 - She bundled the clothes into a bag. — Она быстро сложила одежду в сумку.
-<!--SR:!2026-11-25,46,290-->
+<!--SR:!2027-05-29,185,310-->
 
 swivel chair
 ?
@@ -1688,7 +1688,7 @@ reconciled
 - They reconciled after the argument. — Они помирились после ссоры.
 - She reconciled with her brother. — Она помирилась с братом.
 - We reconciled the figures in both reports. — Мы сверили цифры в обоих отчётах.
-<!--SR:!2026-11-24,27,250-->
+<!--SR:!2027-03-02,95,270-->
 
 rogue
 ?
@@ -1832,7 +1832,7 @@ funnel
 - Use a funnel to fill the bottle. — Используй воронку, чтобы наполнить бутылку.
 - The road funnels traffic into one lane. — Дорога направляет поток машин в одну полосу.
 - Rainwater flows through the funnel. — Дождевая вода стекает через воронку.
-<!--SR:!2026-11-26,37,290-->
+<!--SR:!2027-04-24,148,310-->
 
 breach
 ?
@@ -2080,7 +2080,7 @@ dedication
 - Her dedication to teaching is inspiring. — Её преданность преподаванию вдохновляет.
 - This job takes patience and dedication. — Эта работа требует терпения и самоотдачи.
 - The book has a dedication to his mother. — В книге есть посвящение его матери.
-<!--SR:!2026-11-25,30,250-->
+<!--SR:!2026-12-13,16,230-->
 
 fostering
 ?
@@ -2104,7 +2104,7 @@ well-versed
 - She's well-versed in history. — Она хорошо разбирается в истории.
 - He's well-versed in local customs. — Он хорошо знаком с местными обычаями.
 - We need someone well-versed in Python. — Нам нужен человек, хорошо знающий Python.
-<!--SR:!2026-11-27,29,250-->
+<!--SR:!2027-03-09,102,270-->
 
 hives
 ?
@@ -2280,7 +2280,7 @@ strive
 - We strive to improve every day. — Мы стремимся становиться лучше каждый день.
 - She strives for perfection. — Она стремится к совершенству.
 - They strive to keep prices low. — Они стараются удерживать цены на низком уровне.
-<!--SR:!2026-11-24,5,210-->
+<!--SR:!2026-12-11,16,230-->
 
 astonished
 ?
@@ -2328,7 +2328,7 @@ brittle
 - The old plastic had become brittle. — Старый пластик стал хрупким.
 - Her nails are dry and brittle. — У неё сухие и ломкие ногти.
 - The leaves were brittle underfoot. — Сухие листья крошились под ногами.
-<!--SR:!2026-11-26,11,270-->
+<!--SR:!2027-01-06,40,290-->
 
 revved up
 ?
@@ -2336,7 +2336,7 @@ revved up
 - He revved up the engine. — Он увеличил обороты двигателя.
 - The bike revved up with a roar. — Мотоцикл взревел, набирая обороты.
 - The crowd was revved up before the match. — Перед матчем публика была на взводе.
-<!--SR:!2026-11-27,12,270-->
+<!--SR:!2027-01-10,44,290-->
 
 swerved
 ?
@@ -2352,7 +2352,7 @@ skidding
 - The car was skidding on the ice. — Машину заносило на льду.
 - He came skidding to a stop. — Он остановился, проскользив по земле.
 - The bike went skidding across the road. — Велосипед заскользил поперёк дороги.
-<!--SR:!2026-11-24,9,230-->
+<!--SR:!2026-12-24,29,250-->
 
 stout
 ?
@@ -2360,7 +2360,7 @@ stout
 - A stout man opened the door. — Дверь открыл коренастый мужчина.
 - He carried a stout wooden stick. — Он нёс крепкую деревянную палку.
 - She ordered a pint of stout. — Она заказала пинту стаута.
-<!--SR:!2026-11-24,9,230-->
+<!--SR:!2026-12-23,28,250-->
 
 succumb
 ?
@@ -2368,7 +2368,7 @@ succumb
 - Don't succumb to pressure. — Не поддавайся давлению.
 - I succumbed to temptation. — Я поддался искушению.
 - He succumbed to his injuries. — Он умер от полученных травм.
-<!--SR:!2026-11-24,9,190-->
+<!--SR:!2026-12-20,25,210-->
 
 self-esteem
 ?
@@ -2376,7 +2376,7 @@ self-esteem
 - She has low self-esteem. — У неё низкая самооценка.
 - Learning new skills boosted his self-esteem. — Освоение новых навыков повысило его самооценку.
 - Constant criticism can damage self-esteem. — Постоянная критика может подорвать самооценку.
-<!--SR:!2026-11-27,12,270-->
+<!--SR:!2027-01-11,45,290-->
 
 overly
 ?
@@ -2384,7 +2384,7 @@ overly
 - Don't be overly critical. — Не будь слишком критичным.
 - The instructions are overly complicated. — Инструкции чрезмерно сложные.
 - She seemed overly worried. — Она казалась слишком обеспокоенной.
-<!--SR:!2026-11-25,16,290-->
+<!--SR:!2027-01-27,63,310-->
 
 reliant
 ?
@@ -2392,7 +2392,7 @@ reliant
 - We're reliant on public transport. — Мы зависим от общественного транспорта.
 - The village is reliant on tourism. — Деревня зависит от туризма.
 - He's too reliant on his parents. — Он слишком сильно полагается на родителей.
-<!--SR:!2026-11-25,3,230-->
+<!--SR:!2026-11-30,3,230-->
 
 allegedly
 ?
@@ -2408,7 +2408,7 @@ emphasize
 - She emphasized the need for caution. — Она подчеркнула необходимость осторожности.
 - I want to emphasize one point. — Я хочу особо выделить один момент.
 - The teacher emphasized the final word. — Учитель сделал ударение на последнем слове.
-<!--SR:!2026-11-25,9,230-->
+<!--SR:!2026-12-25,28,250-->
 
 underneath
 ?
@@ -2456,7 +2456,7 @@ allege
 - The lawsuit alleges fraud. — В иске утверждается, что имело место мошенничество.
 - She alleges that he lied. — Она утверждает, что он солгал.
 - They allege that the records were altered. — Они утверждают, что записи изменили.
-<!--SR:!2026-11-25,10,250-->
+<!--SR:!2026-12-31,34,270-->
 
 detainee
 ?
@@ -2472,7 +2472,7 @@ acquisition
 - They announced the acquisition of a small company. — Они объявили о покупке небольшой компании.
 - This painting is the museum's latest acquisition. — Эта картина — последнее приобретение музея.
 - She studies language acquisition in children. — Она изучает, как дети усваивают язык.
-<!--SR:!2026-11-26,11,250-->
+<!--SR:!2027-01-05,39,270-->
 
 comply
 ?
@@ -2496,7 +2496,7 @@ acquire
 - The company acquired a smaller rival. — Компания купила небольшого конкурента.
 - She acquired new skills on the job. — Она освоила новые навыки на работе.
 - I acquired a taste for black coffee. — Я полюбил чёрный кофе.
-<!--SR:!2026-11-25,10,270-->
+<!--SR:!2027-01-03,38,290-->
 
 benevolent
 ?
@@ -2504,7 +2504,7 @@ benevolent
 - She gave him a benevolent smile. — Она доброжелательно ему улыбнулась.
 - The king seemed benevolent. — Король казался добрым.
 - A benevolent donor paid for the repairs. — Щедрый благотворитель оплатил ремонт.
-<!--SR:!2026-11-26,11,270-->
+<!--SR:!2027-01-08,42,290-->
 
 Get rid of
 ?
@@ -2512,7 +2512,7 @@ Get rid of
 - I need to get rid of these boxes. — Мне нужно избавиться от этих коробок.
 - How do I get rid of this stain? — Как вывести это пятно?
 - We got rid of the old sofa. — Мы избавились от старого дивана.
-<!--SR:!2026-11-24,3,230-->
+<!--SR:!2026-12-07,10,250-->
 
 sorrow
 ?
@@ -2520,7 +2520,7 @@ sorrow
 - She felt deep sorrow after his death. — После его смерти она испытывала глубокую печаль.
 - He expressed his sorrow at the news. — Он выразил скорбь в связи с этой новостью.
 - They shared their joys and sorrows. — Они делили радости и горести.
-<!--SR:!2026-11-25,10,270-->
+<!--SR:!2027-01-02,38,290-->
 
 temptation
 ?
@@ -2528,7 +2528,7 @@ temptation
 - I couldn't resist the temptation to laugh. — Я не смог удержаться от смеха.
 - She gave in to temptation and bought the shoes. — Она поддалась соблазну и купила туфли.
 - There's a temptation to skip the boring parts. — Есть соблазн пропустить скучные места.
-<!--SR:!2026-11-25,4,270-->
+<!--SR:!2026-12-12,15,290-->
 
 daunting
 ?
@@ -2568,7 +2568,7 @@ imply
 - Are you implying that I lied? — Ты намекаешь, что я солгал?
 - I didn't mean to imply that it was easy. — Я не хотел сказать, что это легко.
 - Silence doesn't imply agreement. — Молчание не означает согласия.
-<!--SR:!2026-11-25,3,250-->
+<!--SR:!2026-12-01,3,230-->
 
 allegiance
 ?
@@ -2576,7 +2576,7 @@ allegiance
 - They pledged allegiance to the king. — Они присягнули королю на верность.
 - Her allegiance was to the team. — Она была предана своей команде.
 - Some voters switched their allegiance. — Некоторые избиратели стали поддерживать другую сторону.
-<!--SR:!2026-11-24,5,210-->
+<!--SR:!2026-12-11,16,230-->
 
 beyond
 ?
@@ -2624,7 +2624,7 @@ tug
 - She tugged at my sleeve. — Она потянула меня за рукав.
 - He gave the rope a quick tug. — Он резко дёрнул за верёвку.
 - The dog tugged on the leash. — Собака потянула за поводок.
-<!--SR:!2026-11-26,11,270-->
+<!--SR:!2027-01-07,41,290-->
 
 nutshell
 ?
@@ -2632,7 +2632,7 @@ nutshell
 - In a nutshell, we ran out of time. — В двух словах: у нас закончилось время.
 - Can you explain it in a nutshell? — Можешь объяснить это вкратце?
 - A tiny insect hid in the nutshell. — В ореховой скорлупе спряталось крошечное насекомое.
-<!--SR:!2026-11-27,12,270-->
+<!--SR:!2027-01-13,47,290-->
 
 dispatch
 ?
@@ -2640,7 +2640,7 @@ dispatch
 - Your order is ready for dispatch. — Ваш заказ готов к отправке.
 - They dispatched a repair crew. — Они отправили ремонтную бригаду.
 - She filed a dispatch from the capital. — Она передала репортаж из столицы.
-<!--SR:!2026-11-26,11,270-->
+<!--SR:!2027-01-06,40,290-->
 
 surplus
 ?
@@ -2664,7 +2664,7 @@ tailored for
 - The course is tailored for beginners. — Курс разработан специально для начинающих.
 - The layout was tailored for small screens. — Макет адаптировали под небольшие экраны.
 - These workouts are tailored for busy parents. — Эти тренировки рассчитаны на занятых родителей.
-<!--SR:!2026-11-25,3,250-->
+<!--SR:!2026-12-06,11,270-->
 
 smugglers
 ?
@@ -2688,7 +2688,7 @@ estuary
 - The village sits near the estuary. — Деревня находится недалеко от устья реки.
 - Seals often swim into the estuary. — Тюлени часто заплывают в эстуарий.
 - The tide carries salt water into the estuary. — Прилив приносит морскую воду в устье реки.
-<!--SR:!2026-11-25,4,270-->
+<!--SR:!2026-12-12,15,290-->
 
 condemned
 ?
@@ -2696,7 +2696,7 @@ condemned
 - The mayor condemned the attack. — Мэр осудил нападение.
 - He was condemned to death. — Его приговорили к смертной казни.
 - The building was condemned after the fire. — После пожара здание признали непригодным для использования.
-<!--SR:!2026-11-25,3,230-->
+<!--SR:!2026-11-28,1,190-->
 
 allegations
 ?
@@ -2712,7 +2712,7 @@ rural
 - She grew up in a rural area. — Она выросла в сельской местности.
 - They moved to a small rural town. — Они переехали в маленький городок в сельской местности.
 - Rural schools often serve several villages. — В сельских школах часто учатся дети из нескольких деревень.
-<!--SR:!2026-11-24,2,210-->
+<!--SR:!2026-11-29,2,190-->
 
 legitimate
 ?
@@ -2752,7 +2752,7 @@ exempt
 - Children under five are exempt from the fee. — Дети до пяти лет освобождены от платы.
 - This income is exempt from tax. — Этот доход не облагается налогом.
 - No one is exempt from these rules. — Эти правила распространяются на всех.
-<!--SR:!2026-11-25,3,230-->
+<!--SR:!2026-11-28,3,230-->
 
 neglect
 ?
@@ -2760,7 +2760,7 @@ neglect
 - Don't neglect your health. — Не пренебрегай своим здоровьем.
 - The garden had been neglected for years. — За садом годами не ухаживали.
 - The building fell into disrepair through neglect. — Здание обветшало из-за отсутствия ухода.
-<!--SR:!2026-11-24,3,250-->
+<!--SR:!2026-12-07,12,270-->
 
 flange
 ?
@@ -2768,7 +2768,7 @@ flange
 - The pipe has a flange at each end. — На каждом конце трубы есть фланец.
 - Tighten the bolts on the flange. — Затяни болты на фланце.
 - The gasket fits between the two flanges. — Прокладка устанавливается между двумя фланцами.
-<!--SR:!2026-11-26,3,250-->
+<!--SR:!2026-12-09,12,270-->
 
 reimbursement
 ?
@@ -2776,7 +2776,7 @@ reimbursement
 - Keep your receipts for reimbursement. — Сохрани чеки для возмещения расходов.
 - I applied for reimbursement of my travel costs. — Я подал заявление на возмещение расходов на поездку.
 - She received full reimbursement. — Ей полностью возместили расходы.
-<!--SR:!2026-11-25,3,250-->
+<!--SR:!2026-12-04,9,250-->
 
 fur
 ?
@@ -2784,7 +2784,7 @@ fur
 - The cat has soft fur. — У кошки мягкая шерсть.
 - His coat was lined with fur. — Его пальто было на меховой подкладке.
 - The dog's fur was wet. — Шерсть собаки была мокрой.
-<!--SR:!2026-11-24,3,250-->
+<!--SR:!2026-12-06,11,270-->
 
 extinct
 ?
@@ -2792,7 +2792,7 @@ extinct
 - The dodo is extinct. — Дронт вымер.
 - Many species have become extinct. — Многие виды вымерли.
 - The village sits near an extinct volcano. — Деревня находится рядом с потухшим вулканом.
-<!--SR:!2026-11-25,3,230-->
+<!--SR:!2026-12-08,11,250-->
 
 stranded
 ?
@@ -2800,7 +2800,7 @@ stranded
 - We were stranded at the airport. — Мы застряли в аэропорту.
 - The storm left tourists stranded on the island. — Из-за шторма туристы не могли покинуть остров.
 - Use stranded wire for better flexibility. — Для большей гибкости используй многопроволочный провод.
-<!--SR:!2026-11-24,1,170-->
+<!--SR:!2026-12-02,5,190-->
 
 endurance
 ?
@@ -2808,7 +2808,7 @@ endurance
 - Running helps build endurance. — Бег помогает развивать выносливость.
 - The race tested her endurance. — Гонка стала испытанием её выносливости.
 - He showed great endurance during the climb. — Во время восхождения он проявил большую выносливость.
-<!--SR:!2026-11-25,4,270-->
+<!--SR:!2026-12-10,15,290-->
 
 Social bonds
 ?
@@ -2816,7 +2816,7 @@ Social bonds
 - Shared meals strengthen social bonds. — Совместные обеды укрепляют социальные связи.
 - Strong social bonds help us cope with stress. — Крепкие связи с людьми помогают справляться со стрессом.
 - Moving abroad can weaken social bonds. — Переезд за границу может ослабить социальные связи.
-<!--SR:!2026-11-25,3,250-->
+<!--SR:!2026-12-05,10,270-->
 
 devour
 ?
@@ -2824,7 +2824,7 @@ devour
 - He devoured his lunch in minutes. — Он съел обед за считанные минуты.
 - She devoured the novel in one night. — Она прочитала роман запоем за одну ночь.
 - The flames devoured the wooden house. — Пламя поглотило деревянный дом.
-<!--SR:!2026-11-25,4,270-->
+<!--SR:!2026-12-09,14,290-->
 
 intimidating
 ?
@@ -2832,7 +2832,7 @@ intimidating
 - The interview seemed intimidating at first. — Поначалу собеседование казалось пугающим.
 - He has an intimidating presence. — Рядом с ним люди чувствуют себя неуверенно.
 - Speaking to a large crowd can be intimidating. — Выступать перед большой аудиторией бывает страшно.
-<!--SR:!2026-11-25,3,230-->
+<!--SR:!2026-11-28,3,230-->
 
 harsh
 ?
@@ -2840,7 +2840,7 @@ harsh
 - The winters here are harsh. — Зимы здесь суровые.
 - His words sounded harsh. — Его слова прозвучали резко.
 - Avoid harsh cleaning products. — Избегай агрессивных чистящих средств.
-<!--SR:!2026-11-25,3,250-->
+<!--SR:!2026-12-08,11,270-->
 
 amend
 ?
@@ -2848,6 +2848,7 @@ amend
 - We need to amend the contract. — Нам нужно внести поправки в договор.
 - She amended her report. — Она исправила свой отчёт.
 - The law was amended last year. — В прошлом году в закон внесли поправки.
+<!--SR:!2026-11-29,0,190-->
 
 amendment
 ?
@@ -2925,7 +2926,7 @@ humble
 - He stayed humble despite his success. — Несмотря на успех, он остался скромным.
 - She comes from a humble background. — Она из простой семьи.
 - In my humble opinion, it's too expensive. — По моему скромному мнению, это слишком дорого.
-<!--SR:!2026-11-24,1,230-->
+<!--SR:!2026-11-30,1,190-->
 
 inquire
 ?
@@ -2947,3 +2948,66 @@ deity
 - The temple was dedicated to a local deity. — Храм был посвящён местному божеству.
 - They worshipped several deities. — Они поклонялись нескольким божествам.
 - The statue depicts a deity. — Статуя изображает божество.
+
+premise
+?
+предпосылка, исходное допущение; основная идея (истории или рассуждения)
+- Your argument rests on a false premise. — Твой довод основан на ложной предпосылке.
+- The film has an interesting premise. — У фильма интересная исходная идея.
+- Let's test that premise. — Давай проверим это допущение.
+
+restrained
+?
+сдержанный, умеренный; удерживаемый, ограниченный в движениях
+- She gave a restrained smile. — Она сдержанно улыбнулась.
+- His response was calm and restrained. — Он ответил спокойно и сдержанно.
+- The passenger had to be restrained. — Пассажира пришлось удерживать силой.
+
+compassion
+?
+сострадание, сочувствие и желание помочь
+- She showed compassion for the injured animal. — Она проявила сострадание к раненому животному.
+- He treated everyone with compassion. — Он относился ко всем с сочувствием.
+- Have some compassion for her. — Прояви к ней немного сострадания.
+
+portray
+?
+изображать, представлять; играть роль
+- The film portrays life in a small town. — Фильм изображает жизнь маленького города.
+- He was portrayed as a hero. — Его представили героем.
+- She portrays a detective in the series. — Она играет детектива в сериале.
+
+whereby
+?
+посредством которого; по которому, благодаря которому (о механизме или порядке действий)
+- We need a system whereby everyone can vote. — Нам нужна система, при которой каждый сможет проголосовать.
+- They reached a deal whereby both sides would benefit. — Они заключили сделку, по которой обе стороны получат выгоду.
+- This is the process whereby waste becomes fuel. — Это процесс, посредством которого отходы превращаются в топливо.
+
+envious
+?
+завидующий, испытывающий зависть (envious of)
+- I'm envious of your garden. — Я завидую твоему саду.
+- She gave him an envious look. — Она посмотрела на него с завистью.
+- He was envious of their success. — Он завидовал их успеху.
+
+rotting
+?
+гниющий, разлагающийся
+- The bin was full of rotting fruit. — В ведре было полно гниющих фруктов.
+- We replaced the rotting wood. — Мы заменили гниющую древесину.
+- The smell of rotting leaves filled the air. — В воздухе стоял запах гниющих листьев.
+
+intestines
+?
+кишечник; кишки
+- Food passes through the intestines. — Пища проходит через кишечник.
+- The intestines absorb nutrients from food. — Кишечник всасывает питательные вещества из пищи.
+- The doctor examined his intestines. — Врач обследовал его кишечник.
+
+hooves
+?
+копыта (множественное число от hoof)
+- We heard hooves on the road. — Мы услышали стук копыт на дороге.
+- The horse's hooves sank into the mud. — Копыта лошади увязли в грязи.
+- She cleaned the pony's hooves. — Она почистила копыта пони.
