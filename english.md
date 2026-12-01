@@ -640,7 +640,7 @@ swell
 - Her ankle began to swell. — Её лодыжка начала опухать.
 - A large swell reached the beach. — К берегу пришла большая волна.
 - The crowd swelled after lunch. — После обеда толпа увеличилась.
-<!--SR:!2026-11-28,70,270-->
+<!--SR:!2027-08-21,264,290-->
 
 Soaked
 ?
@@ -1072,7 +1072,7 @@ frying grease
 - The pan was covered in frying grease. — Сковорода была покрыта жиром от жарки.
 - Hot frying grease can burn you. — Горячий жир для жарки может обжечь.
 - Pour the grease into a jar. — Перелей жир в банку.
-<!--SR:!2026-11-29,47,290-->
+<!--SR:!2027-06-07,189,310-->
 
 counter peer
 ?
@@ -1176,7 +1176,7 @@ switched the ignition
 - He switched the ignition on. — Он включил зажигание.
 - She switched off the ignition. — Она выключила зажигание.
 - The engine started after he switched the ignition. — Двигатель завёлся после того, как он включил зажигание.
-<!--SR:!2026-11-29,61,310-->
+<!--SR:!2027-08-19,262,330-->
 
 sleek
 ?
@@ -1440,7 +1440,7 @@ swivel chair
 - He sat in a swivel chair. — Он сидел во вращающемся кресле.
 - She turned the swivel chair around. — Она развернула вращающееся кресло.
 - The office needs a new swivel chair. — В офис нужно новое вращающееся кресло.
-<!--SR:!2026-11-28,46,290-->
+<!--SR:!2027-06-01,183,310-->
 
 squeaking back
 ?
@@ -1728,7 +1728,7 @@ squint
 - He squinted in the bright sun. — Он прищурился на ярком солнце.
 - She squinted at the tiny print. — Она прищурилась, разглядывая мелкий шрифт.
 - I had to squint to see the sign. — Мне пришлось щуриться, чтобы прочитать вывеску.
-<!--SR:!2026-11-30,41,290-->
+<!--SR:!2026-12-23,22,270-->
 
 scar
 ?
@@ -1768,7 +1768,7 @@ groin
 - He pulled a muscle in his groin. — Он потянул мышцу в паху.
 - The pain spread to his groin. — Боль отдавала в пах.
 - The ball hit him in the groin. — Мяч попал ему в пах.
-<!--SR:!2026-11-28,39,290-->
+<!--SR:!2027-05-08,158,310-->
 
 Aside
 ?
@@ -1960,7 +1960,7 @@ strew
 - They strew petals along the path. — Они рассыпают лепестки вдоль дорожки.
 - Don't strew your clothes across the floor. — Не разбрасывай одежду по полу.
 - The floor was strewn with papers. — Пол был усеян бумагами.
-<!--SR:!2026-11-30,21,270-->
+<!--SR:!2027-02-15,77,290-->
 
 screeching
 ?
@@ -1992,7 +1992,7 @@ stumbled
 - He stumbled over a rock. — Он споткнулся о камень.
 - She stumbled on the stairs. — Она оступилась на лестнице.
 - I stumbled over my words. — Я запнулся, подбирая слова.
-<!--SR:!2026-11-30,40,290-->
+<!--SR:!2027-03-25,114,290-->
 
 Hauling
 ?
@@ -2048,7 +2048,7 @@ lousy
 - I had a lousy day. — У меня был паршивый день.
 - The food was lousy. — Еда была отвратительной.
 - I'm lousy at drawing. — Я ужасно рисую.
-<!--SR:!2026-11-29,32,270-->
+<!--SR:!2026-12-04,4,270-->
 
 seduce
 ?
@@ -2392,7 +2392,7 @@ reliant
 - We're reliant on public transport. — Мы зависим от общественного транспорта.
 - The village is reliant on tourism. — Деревня зависит от туризма.
 - He's too reliant on his parents. — Он слишком сильно полагается на родителей.
-<!--SR:!2026-11-30,3,230-->
+<!--SR:!2026-12-12,11,250-->
 
 allegedly
 ?
@@ -2424,7 +2424,7 @@ fabulous
 - You look fabulous! — Ты выглядишь потрясающе!
 - We had a fabulous time. — Мы великолепно провели время.
 - The view from here is fabulous. — Вид отсюда потрясающий.
-<!--SR:!2026-11-29,11,270-->
+<!--SR:!2027-01-12,43,290-->
 
 astonishing
 ?
@@ -2488,7 +2488,7 @@ bail
 - She was released on bail. — Её отпустили под залог.
 - His family posted bail. — Его семья внесла залог.
 - The judge denied bail. — Судья отказал в освобождении под залог.
-<!--SR:!2026-11-28,5,190-->
+<!--SR:!2026-12-14,14,210-->
 
 acquire
 ?
@@ -2536,7 +2536,7 @@ daunting
 - It's a daunting task. — Задача кажется очень сложной.
 - The first day felt daunting. — Первый день меня пугал.
 - The prospect of moving abroad was daunting. — Мысль о переезде за границу пугала.
-<!--SR:!2026-11-30,8,230-->
+<!--SR:!2026-12-27,27,250-->
 
 candid
 ?
@@ -2568,7 +2568,7 @@ imply
 - Are you implying that I lied? — Ты намекаешь, что я солгал?
 - I didn't mean to imply that it was easy. — Я не хотел сказать, что это легко.
 - Silence doesn't imply agreement. — Молчание не означает согласия.
-<!--SR:!2026-12-01,3,230-->
+<!--SR:!2026-12-11,10,250-->
 
 allegiance
 ?
@@ -2592,7 +2592,7 @@ call of duty
 - She felt the call of duty. — Она почувствовала, что долг зовёт её.
 - He answered the call of duty. — Он откликнулся на зов долга.
 - She went beyond the call of duty. — Она сделала больше, чем требовал её долг.
-<!--SR:!2026-11-30,15,290-->
+<!--SR:!2027-01-31,62,310-->
 
 militants
 ?
@@ -2608,7 +2608,7 @@ anticipate
 - We anticipate some delays. — Мы ожидаем задержек.
 - I hadn't anticipated that question. — Я не предвидел такого вопроса.
 - Try to anticipate what your customers will need. — Попробуй заранее понять, что понадобится клиентам.
-<!--SR:!2026-11-30,9,250-->
+<!--SR:!2027-01-02,32,270-->
 
 snug
 ?
@@ -2616,7 +2616,7 @@ snug
 - We stayed snug under the blankets. — Нам было тепло и уютно под одеялами.
 - These boots are a bit snug. — Эти ботинки немного тесноваты.
 - The lid should fit snugly. — Крышка должна плотно прилегать.
-<!--SR:!2026-11-28,8,230-->
+<!--SR:!2026-12-26,25,250-->
 
 tug
 ?
@@ -2656,7 +2656,7 @@ tumble
 - The box tumbled down the stairs. — Коробка покатилась вниз по лестнице.
 - She took a tumble on the ice. — Она упала на льду.
 - Prices tumbled overnight. — Цены резко упали за ночь.
-<!--SR:!2026-11-29,7,190-->
+<!--SR:!2026-12-21,20,210-->
 
 tailored for
 ?
@@ -2680,7 +2680,7 @@ oversight
 - The project needs independent oversight. — Проекту нужен независимый надзор.
 - The committee provides oversight of spending. — Комитет контролирует расходы.
 - I left your name off the list by oversight. — Я по недосмотру не включил твоё имя в список.
-<!--SR:!2026-11-30,10,250-->
+<!--SR:!2027-01-05,35,270-->
 
 estuary
 ?
@@ -2696,7 +2696,7 @@ condemned
 - The mayor condemned the attack. — Мэр осудил нападение.
 - He was condemned to death. — Его приговорили к смертной казни.
 - The building was condemned after the fire. — После пожара здание признали непригодным для использования.
-<!--SR:!2026-11-28,1,190-->
+<!--SR:!2026-12-03,3,210-->
 
 allegations
 ?
@@ -2704,7 +2704,7 @@ allegations
 - She denied the allegations. — Она отвергла обвинения.
 - Police are investigating allegations of fraud. — Полиция проверяет заявления о мошенничестве.
 - The article made serious allegations. — В статье прозвучали серьёзные обвинения.
-<!--SR:!2026-11-29,8,230-->
+<!--SR:!2026-12-26,26,250-->
 
 rural
 ?
@@ -2712,7 +2712,7 @@ rural
 - She grew up in a rural area. — Она выросла в сельской местности.
 - They moved to a small rural town. — Они переехали в маленький городок в сельской местности.
 - Rural schools often serve several villages. — В сельских школах часто учатся дети из нескольких деревень.
-<!--SR:!2026-11-29,2,190-->
+<!--SR:!2026-12-05,5,210-->
 
 legitimate
 ?
@@ -2752,7 +2752,7 @@ exempt
 - Children under five are exempt from the fee. — Дети до пяти лет освобождены от платы.
 - This income is exempt from tax. — Этот доход не облагается налогом.
 - No one is exempt from these rules. — Эти правила распространяются на всех.
-<!--SR:!2026-11-28,3,230-->
+<!--SR:!2026-12-10,10,250-->
 
 neglect
 ?
@@ -2832,7 +2832,7 @@ intimidating
 - The interview seemed intimidating at first. — Поначалу собеседование казалось пугающим.
 - He has an intimidating presence. — Рядом с ним люди чувствуют себя неуверенно.
 - Speaking to a large crowd can be intimidating. — Выступать перед большой аудиторией бывает страшно.
-<!--SR:!2026-11-28,3,230-->
+<!--SR:!2026-12-02,2,210-->
 
 harsh
 ?
@@ -2848,7 +2848,7 @@ amend
 - We need to amend the contract. — Нам нужно внести поправки в договор.
 - She amended her report. — Она исправила свой отчёт.
 - The law was amended last year. — В прошлом году в закон внесли поправки.
-<!--SR:!2026-11-29,0,190-->
+<!--SR:!2026-12-04,3,210-->
 
 amendment
 ?
@@ -2870,6 +2870,7 @@ adverse
 - The flight was delayed by adverse weather. — Рейс задержали из-за неблагоприятной погоды.
 - The medicine had adverse effects. — Лекарство вызвало нежелательные эффекты.
 - They succeeded despite adverse conditions. — Они добились успеха вопреки неблагоприятным условиям.
+<!--SR:!2026-12-01,0,230-->
 
 adjacent
 ?
@@ -2877,6 +2878,7 @@ adjacent
 - We booked adjacent rooms. — Мы забронировали соседние номера.
 - The car park is adjacent to the station. — Парковка находится рядом с вокзалом.
 - They bought the adjacent plot of land. — Они купили соседний земельный участок.
+<!--SR:!2026-12-02,1,230-->
 
 acute
 ?
@@ -2926,7 +2928,7 @@ humble
 - He stayed humble despite his success. — Несмотря на успех, он остался скромным.
 - She comes from a humble background. — Она из простой семьи.
 - In my humble opinion, it's too expensive. — По моему скромному мнению, это слишком дорого.
-<!--SR:!2026-11-30,1,190-->
+<!--SR:!2026-12-03,3,210-->
 
 inquire
 ?
@@ -2962,6 +2964,7 @@ restrained
 - She gave a restrained smile. — Она сдержанно улыбнулась.
 - His response was calm and restrained. — Он ответил спокойно и сдержанно.
 - The passenger had to be restrained. — Пассажира пришлось удерживать силой.
+<!--SR:!2026-12-01,0,230-->
 
 compassion
 ?
@@ -2997,6 +3000,7 @@ rotting
 - The bin was full of rotting fruit. — В ведре было полно гниющих фруктов.
 - We replaced the rotting wood. — Мы заменили гниющую древесину.
 - The smell of rotting leaves filled the air. — В воздухе стоял запах гниющих листьев.
+<!--SR:!2026-12-05,4,270-->
 
 intestines
 ?
@@ -3011,3 +3015,108 @@ hooves
 - We heard hooves on the road. — Мы услышали стук копыт на дороге.
 - The horse's hooves sank into the mud. — Копыта лошади увязли в грязи.
 - She cleaned the pony's hooves. — Она почистила копыта пони.
+
+tamper
+?
+вмешиваться, самовольно что-то менять; подделывать (tamper with)
+- Someone tampered with the lock. — Кто-то поковырялся в замке.
+- Don't tamper with the wiring. — Не трогай проводку.
+- They tampered with the evidence. — Они подделали улики.
+
+revered
+?
+глубоко уважаемый, почитаемый
+- She is a revered figure in jazz. — Она пользуется большим уважением в мире джаза.
+- The poet is still revered in his hometown. — В родном городе поэта до сих пор почитают.
+- This site is revered by local communities. — Местные жители почитают это место.
+
+collide
+?
+сталкиваться, врезаться (collide with)
+- Two cars collided at the intersection. — На перекрёстке столкнулись две машины.
+- He nearly collided with a cyclist. — Он чуть не столкнулся с велосипедистом.
+- Their schedules often collide. — Их расписания часто конфликтуют.
+
+surrender
+?
+сдаваться, капитулировать; отдавать, передавать по требованию
+- The soldiers refused to surrender. — Солдаты отказались сдаваться.
+- He surrendered to the police. — Он сдался полиции.
+- I had to surrender my passport. — Мне пришлось сдать паспорт.
+
+obscene
+?
+непристойный, неприличный; возмутительно большой (о цене или сумме)
+- Someone shouted an obscene word. — Кто-то выкрикнул непристойное слово.
+- He made an obscene gesture. — Он показал неприличный жест.
+- They charged an obscene amount for parking. — Они запросили неприлично много за парковку.
+
+perplexed
+?
+озадаченный, сбитый с толку
+- She looked perplexed by the question. — Вопрос явно её озадачил.
+- I'm perplexed by his sudden change of plans. — Меня озадачила его внезапная смена планов.
+- He gave me a perplexed look. — Он озадаченно посмотрел на меня.
+
+fiddled
+?
+теребил, возился (fiddled with); играл на скрипке (прошедшее время от fiddle)
+- He fiddled with his keys while he waited. — Пока он ждал, он теребил ключи.
+- I fiddled with the settings until it worked. — Я повозился с настройками, пока всё не заработало.
+- She fiddled for the dancers at the fair. — Она играла на скрипке для танцующих на ярмарке.
+
+reluctance
+?
+нежелание, неохота, отсутствие готовности
+- I understand your reluctance to sign. — Я понимаю твоё нежелание подписывать.
+- He agreed with obvious reluctance. — Он согласился с явной неохотой.
+- Her reluctance to ask for help slowed things down. — Из-за её нежелания просить о помощи дело шло медленнее.
+
+spoil
+?
+портить, испортить; баловать
+- Don't let the rain spoil the day. — Не дай дождю испортить тебе день.
+- The milk will spoil if you leave it out. — Молоко испортится, если оставить его вне холодильника.
+- My grandparents used to spoil me. — Бабушка с дедушкой меня баловали.
+
+blushed
+?
+покраснел, зарделся (от смущения, стыда или удовольствия)
+- She blushed when he praised her. — Она покраснела, когда он её похвалил.
+- I blushed at the memory. — Я покраснел, вспомнив об этом.
+- He blushed and looked away. — Он покраснел и отвёл взгляд.
+
+revelation
+?
+откровение, неожиданное открытие; разглашение ранее неизвестного
+- The ending was a shocking revelation. — Концовка раскрыла шокирующую правду.
+- Her latest revelation surprised everyone. — Её последнее откровение всех удивило.
+- Freshly roasted coffee was a revelation to me. — Свежеобжаренный кофе стал для меня открытием.
+
+meekly
+?
+кротко, покорно, без возражений
+- He nodded meekly and sat down. — Он покорно кивнул и сел.
+- She meekly accepted the blame. — Она без возражений взяла вину на себя.
+- “Yes, sir,” he said meekly. — «Да, сэр», — тихо и покорно ответил он.
+
+sag
+?
+провисать, прогибаться; проседать, ослабевать
+- The shelf began to sag under the books. — Полка начала прогибаться под тяжестью книг.
+- The old sofa sags in the middle. — Старый диван просел посередине.
+- Sales started to sag in July. — В июле продажи начали падать.
+
+pondered
+?
+размышлял, обдумывал (прошедшее время от ponder)
+- She pondered the offer over lunch. — За обедом она обдумывала предложение.
+- He pondered what to say next. — Он размышлял, что сказать дальше.
+- I pondered the question for a moment. — Я на мгновение задумался над вопросом.
+
+immensely
+?
+чрезвычайно, очень сильно, в огромной степени
+- I enjoyed the trip immensely. — Поездка мне очень понравилась.
+- Your advice helped immensely. — Твой совет очень помог.
+- She's immensely proud of her team. — Она невероятно гордится своей командой.
